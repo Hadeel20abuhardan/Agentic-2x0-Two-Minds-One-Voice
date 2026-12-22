@@ -1,0 +1,33 @@
+# API keys and environment variables
+.env
+.env.*
+
+# Generated HTML files
+*.html
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Crash and log files
+core
+core.[0-9]*
+*.crash
+*.log
+*.dump
+
+# Virtual environments
+.venv/
+venv/
+
+# Windows temporary files
+*:Zone.Identifier
+Thumbs.db
+
+# Editor temporary files
+*.swp
+*.swo
